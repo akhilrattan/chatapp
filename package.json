@@ -1,0 +1,1 @@
+{"name":"quickchat","private":true,"scripts":{"build":"npm ci --prefix server && npm ci --include=dev --prefix client && npm run build --prefix client","start":"cd server && npm start","test":"node server/check.mjs"}}
